@@ -17,7 +17,7 @@
 
 <table align="center">
   <tr>
-    <td align="center"><img src="media/screenshot-desktop.png" alt="A pyrotechnic's flamethrower setting a pack of brood on fire on an Avery Center floor, in a desktop browser" width="600"></td>
+    <td align="center"><img src="media/screenshot-desktop.png" alt="A pyrotechnic's flamethrower setting a pack of brood on fire in an Avery Center lab, in a desktop browser" width="600"></td>
     <td align="center"><img src="media/screenshot-phone.png" alt="The same fight on a phone, with the touch controls along the bottom" width="156"></td>
   </tr>
   <tr>
